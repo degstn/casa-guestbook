@@ -1,0 +1,8 @@
+# the casa guestbook
+
+Everyone who has signed from the terminal at [casa.degstn.com](https://casa.degstn.com).
+To add your name, open it and type `/sign <your message>`.
+
+Each signature is a commit, so `git log` is the guestbook too. Times are UTC.
+
+- `2026-12-25 11:27` **Taher**: Fairs
