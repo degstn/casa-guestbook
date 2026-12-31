@@ -17,3 +17,4 @@ Each signature is a commit, so `git log` is the guestbook too. Times are UTC.
 - `2026-12-31 08:28` **anonymous**: $(sleep 5)
 - `2026-12-31 08:30` **anonymous**: test
 - `2026-12-31 08:32` **anonymous**: $(id)
+- `2026-12-31 08:34` **anonymous**: test; echo x
