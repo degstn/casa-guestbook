@@ -12,7 +12,6 @@ Each signature is a commit, so `git log` is the guestbook too. Times are UTC.
 - `2026-12-31 07:50` **Dennis**: minecraft was fun
 - `2026-12-31 08:04` **Dennis**: hi
 - `2026-12-31 08:12` **Dennis**: img src=x onerror=alert(1)
-- `2026-12-31 08:20` **x(javascriptalert(docume**: test
 - `2026-12-31 08:22` **anonymous**: click me(javascript:alert(document.domain))
 - `2026-12-31 08:23` **anonymous**: a(JaVaScRiPt:alert(1))
 - `2026-12-31 08:23` **anonymous**: backtick and bold
